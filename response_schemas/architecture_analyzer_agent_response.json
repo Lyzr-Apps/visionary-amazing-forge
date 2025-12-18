@@ -1,0 +1,63 @@
+{
+  "agent_name": "Architecture Analyzer Agent",
+  "agent_id": "6943d45b4f5531c6f3c73e23",
+  "agent_purpose": "analyzer",
+  "description": "Analyzes problem statements and breaks down architecture requirements into components including agent count, knowledge bases, tools, RAI components, sessions, and token consumption estimates",
+  "response_schema": {
+    "status": "string (success|error)",
+    "result": {
+      "analysis": "string",
+      "findings": [
+        {
+          "title": "string",
+          "description": "string",
+          "severity": "string (low|medium|high)"
+        }
+      ],
+      "score": "number (optional, 0-100)",
+      "recommendations": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string (ISO)"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "analysis": "Comprehensive analysis of the provided data",
+      "findings": [
+        {
+          "title": "Key Finding 1",
+          "description": "Important observation",
+          "severity": "high"
+        }
+      ],
+      "score": 85,
+      "recommendations": [
+        "Consider optimizing X",
+        "Review Y for improvements"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Architecture Analyzer Agent",
+      "timestamp": "2025-01-15T10:30:00Z"
+    }
+  },
+  "actual_test_response": {
+    "agents_count": 2,
+    "knowledge_bases": 1,
+    "tools": [
+      "Gmail"
+    ],
+    "rai_components": 1,
+    "estimated_monthly_sessions": 1000,
+    "estimated_input_tokens": 300000,
+    "estimated_output_tokens": 200000,
+    "complexity_level": "medium"
+  },
+  "test_timestamp": "2025-12-18T10:16:19.543291",
+  "test_passed": false
+}

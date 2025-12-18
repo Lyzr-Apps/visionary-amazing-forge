@@ -1,0 +1,40 @@
+{
+  "agent_name": "Cost Calculator Agent",
+  "agent_id": "6943d4623cc5fbe223b026b7",
+  "test_message": "Calculate costs for: 2 agents, 1 knowledge base, 1 tool integration (Gmail), 1 RAI component, 5000 estimated monthly sessions, 100000 input tokens, 50000 output tokens monthly",
+  "expected_purpose": "calculator",
+  "timestamp": "2025-12-18T10:16:24.998754",
+  "is_valid_json": true,
+  "validation_errors": [
+    "Missing 'status' field",
+    "Missing 'result' field",
+    "Missing 'metadata' field (optional but recommended)"
+  ],
+  "actual_response": {
+    "setup_costs": {
+      "agents": 10,
+      "knowledge_bases": 20,
+      "tools": 10,
+      "rai_components": 15,
+      "total_setup": 55
+    },
+    "monthly_costs": {
+      "sessions": 250,
+      "tokens": 0.015,
+      "model_cost": 6,
+      "total_monthly": 256.015
+    },
+    "optimization_tips": [
+      "Review and minimize the number of monthly sessions to lower ongoing costs.",
+      "Optimize your prompt and completion lengths to reduce token usage.",
+      "Consider using a less expensive model variant (e.g., GPT-4 Mini or GPT-4 Nano) if response quality requirements allow.",
+      "Only add necessary tools and RAI components to keep setup costs low."
+    ],
+    "cost_comparison": {
+      "gpt4_1_monthly": 256.015,
+      "gpt4_mini_monthly": 255.6075,
+      "gpt4_nano_monthly": 255.265
+    }
+  },
+  "raw_response": "{\n  \"setup_costs\": {\n    \"agents\": 10,\n    \"knowledge_bases\": 20,\n    \"tools\": 10,\n    \"rai_components\": 15,\n    \"total_setup\": 55\n  },\n  \"monthly_costs\": {\n    \"sessions\": 250,\n    \"tokens\": 0.015,\n    \"model_cost\": 6,\n    \"total_monthly\": 256.015\n  },\n  \"optimization_tips\": [\n    \"Review and minimize the number of monthly sessions to lower ongoing costs.\",\n    \"Optimize your prompt and completion lengths to reduce token usage.\",\n    \"Consider using a less expensive model variant (e.g., GPT-4 Mini or GPT-4 Nano) if response quality requirements allow.\",\n    \"Only add necessary tools and RAI components to keep setup costs low.\"\n  ],\n  \"cost_comparison\": {\n    \"gpt4_1_monthly\": 256.015,\n    \"gpt4_mini_monthly\": 255.6075,\n    \"gpt4_nano_monthly\": 255.265\n  }\n}"
+}

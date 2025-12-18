@@ -1,0 +1,76 @@
+{
+  "agent_name": "Cost Calculator Agent",
+  "agent_id": "6943d4623cc5fbe223b026b7",
+  "agent_purpose": "calculator",
+  "description": "Calculates setup and monthly costs for Lyzr solutions based on architecture components using the pricing model, and provides cost optimization recommendations",
+  "response_schema": {
+    "status": "string (success|error)",
+    "result": {
+      "total_value": "number",
+      "breakdown": [
+        {
+          "category": "string",
+          "amount": "number",
+          "description": "string"
+        }
+      ],
+      "summary": "string",
+      "currency": "string (optional)"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string (ISO)"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "total_value": 150.0,
+      "breakdown": [
+        {
+          "category": "Base Cost",
+          "amount": 100,
+          "description": "Primary calculation"
+        },
+        {
+          "category": "Additional",
+          "amount": 50,
+          "description": "Extra charges"
+        }
+      ],
+      "summary": "Total calculated based on input parameters"
+    },
+    "metadata": {
+      "agent_name": "Cost Calculator Agent",
+      "timestamp": "2025-01-15T10:30:00Z"
+    }
+  },
+  "actual_test_response": {
+    "setup_costs": {
+      "agents": 10,
+      "knowledge_bases": 20,
+      "tools": 10,
+      "rai_components": 15,
+      "total_setup": 55
+    },
+    "monthly_costs": {
+      "sessions": 250,
+      "tokens": 0.015,
+      "model_cost": 6,
+      "total_monthly": 256.015
+    },
+    "optimization_tips": [
+      "Review and minimize the number of monthly sessions to lower ongoing costs.",
+      "Optimize your prompt and completion lengths to reduce token usage.",
+      "Consider using a less expensive model variant (e.g., GPT-4 Mini or GPT-4 Nano) if response quality requirements allow.",
+      "Only add necessary tools and RAI components to keep setup costs low."
+    ],
+    "cost_comparison": {
+      "gpt4_1_monthly": 256.015,
+      "gpt4_mini_monthly": 255.6075,
+      "gpt4_nano_monthly": 255.265
+    }
+  },
+  "test_timestamp": "2025-12-18T10:16:24.999925",
+  "test_passed": false
+}

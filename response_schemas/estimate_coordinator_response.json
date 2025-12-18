@@ -1,0 +1,99 @@
+{
+  "agent_name": "Estimate Coordinator",
+  "agent_id": "6943d4694f5531c6f3c73e26",
+  "agent_purpose": "manager",
+  "description": "Manager agent that coordinates architecture analysis and cost calculation to provide comprehensive estimates with architecture details and cost summaries",
+  "response_schema": {
+    "status": "string (success|error)",
+    "result": {
+      "final_output": "object (aggregated result from sub-agents)",
+      "sub_agent_results": [
+        {
+          "agent_name": "string",
+          "status": "string",
+          "output": "object"
+        }
+      ],
+      "summary": "string",
+      "workflow_completed": "boolean"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string (ISO)",
+      "sub_agents_used": [
+        "string"
+      ]
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "final_output": {
+        "aggregated": "data from all sub-agents"
+      },
+      "sub_agent_results": [
+        {
+          "agent_name": "Sub-Agent 1",
+          "status": "success",
+          "output": {
+            "data": "result"
+          }
+        }
+      ],
+      "summary": "All sub-agents completed successfully",
+      "workflow_completed": true
+    },
+    "metadata": {
+      "agent_name": "Estimate Coordinator",
+      "timestamp": "2025-01-15T10:30:00Z",
+      "sub_agents_used": [
+        "Sub-Agent 1"
+      ]
+    }
+  },
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "architecture": {
+        "agents_count": 3,
+        "knowledge_bases": 2,
+        "tools": [
+          "Gmail",
+          "Google Drive",
+          "Slack"
+        ],
+        "rai_components": 2,
+        "estimated_monthly_sessions": 5000,
+        "complexity_level": "high"
+      },
+      "costs": {
+        "setup_costs": {
+          "agents": 15,
+          "knowledge_bases": 40,
+          "tools": 30,
+          "rai_components": 30,
+          "total_setup": 115
+        },
+        "monthly_costs": {
+          "sessions": 250,
+          "tokens": 1400,
+          "model_cost": 0,
+          "total_monthly": 1650
+        },
+        "optimization_tips": [
+          "Reduce the number of monthly sessions if possible through batching or more efficient workflows.",
+          "Optimize your agents and prompts to minimize unnecessary token usage.",
+          "Reassess tool integrations for necessity\u2014eliminate or combine where possible.",
+          "Consolidate knowledge bases if overlapping to reduce setup and maintenance overhead."
+        ]
+      },
+      "summary": "A high-complexity customer support automation solution for 1000 users will require 3 agents, 2 knowledge bases, and integrations with Gmail, Google Drive, and Slack, plus 2 RAI components. Estimated setup cost is $115, with monthly operational costs around $1,650. Cost-saving opportunities exist through session reduction, agent prompt optimization, and potential tool/knowledge base consolidation."
+    },
+    "metadata": {
+      "agent_name": "Estimate Coordinator",
+      "timestamp": "2024-06-09T10:46:15Z"
+    }
+  },
+  "test_timestamp": "2025-12-18T10:16:44.808352",
+  "test_passed": true
+}

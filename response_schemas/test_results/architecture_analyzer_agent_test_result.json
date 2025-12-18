@@ -1,0 +1,26 @@
+{
+  "agent_name": "Architecture Analyzer Agent",
+  "agent_id": "6943d45b4f5531c6f3c73e23",
+  "test_message": "Analyze the architecture for a customer support chatbot that uses email integration, handles 1000 monthly sessions, and needs document retrieval from a knowledge base.",
+  "expected_purpose": "analyzer",
+  "timestamp": "2025-12-18T10:16:19.542577",
+  "is_valid_json": true,
+  "validation_errors": [
+    "Missing 'status' field",
+    "Missing 'result' field",
+    "Missing 'metadata' field (optional but recommended)"
+  ],
+  "actual_response": {
+    "agents_count": 2,
+    "knowledge_bases": 1,
+    "tools": [
+      "Gmail"
+    ],
+    "rai_components": 1,
+    "estimated_monthly_sessions": 1000,
+    "estimated_input_tokens": 300000,
+    "estimated_output_tokens": 200000,
+    "complexity_level": "medium"
+  },
+  "raw_response": "{\n  \"agents_count\": 2,\n  \"knowledge_bases\": 1,\n  \"tools\": [\"Gmail\"],\n  \"rai_components\": 1,\n  \"estimated_monthly_sessions\": 1000,\n  \"estimated_input_tokens\": 300000,\n  \"estimated_output_tokens\": 200000,\n  \"complexity_level\": \"medium\"\n}"
+}
